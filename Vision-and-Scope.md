@@ -1,6 +1,6 @@
 # KU Polls Vision and Scope
 
-Author:  Atikarn Kruaykriangkrai 
+Author:  Atikarn Kruaykriangkrai <br />
 Revised: 20-8-2024
 
 ## Background
