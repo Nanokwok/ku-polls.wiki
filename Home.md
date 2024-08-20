@@ -1,4 +1,4 @@
 Project documents and software design documents.
-* [Vision and Scope](https://github.com/Nanokwok/ku-polls/wiki/Vision-and-Scope)
-* [Requirements](https://github.com/Nanokwok/ku-polls/wiki/Requirements)
-* [Project Plan](https://github.com/Nanokwok/ku-polls/wiki/Project-Plan)
+* [Vision and Scope](https://github.com/Nanokwok/ku-polls/wiki/Vision-and-Scope) describes the purpose and goal of the project
+* [Requirements](https://github.com/Nanokwok/ku-polls/wiki/Requirements) for the entire KU Polls application
+* [Project Plan](https://github.com/Nanokwok/ku-polls/wiki/Project-Plan) with features to add in each iteration.
