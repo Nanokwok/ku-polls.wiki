@@ -1,4 +1,4 @@
-##Functional Requirements
+## Functional Requirements
 
 1. Multi-choice poll questions with customizable polling periods.
 2. Authenticated users can respond during the polling period.
@@ -9,6 +9,6 @@
 7. Optional KU login restriction for voting.
 8. Portable application with simple installation.
 
-##Nonfunctional Requirements
+## Nonfunctional Requirements
 
 To be added.
