@@ -1,1 +1,1 @@
-To be added.
+The application split in to 4 iterations. Each iteration has a duration of one month.
