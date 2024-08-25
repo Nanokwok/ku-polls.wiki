@@ -1,5 +1,3 @@
-# Iteration 1 Plan
-
 ## Goal
 Implement a basic Django polls application following the official Django tutorial parts 1-6, establishing a foundation for further development and learning within a 3-day timeframe.
 
