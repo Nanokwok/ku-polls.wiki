@@ -50,13 +50,27 @@ Two such products are:
 * Survey Monkey - has several types of survey items and limit poll dates, but free version has many limitations.
 
 ## Main Features
-To be added.
+1. User Authentication: Allow students to log in using their university credentials.
+2. Create Polls: Authorized users can create new polls with multiple-choice questions.
+3. Vote on Polls: Authenticated users can vote on active polls.
+4. View Results: Users can view poll results in real-time, displayed as percentages and graphical charts.
+5. Poll Scheduling: Set start and end dates for polls to control their availability.
+6. Admin Dashboard: Administrators can manage polls, users, and view detailed analytics.
 
 ## Optional Features For Staged Release
-To be added.
+1. Email Notifications: Send alerts to users about new polls or reminders for polls closing soon.
+2. Mobile Responsiveness: Optimize the application for mobile devices.
+3. Comment Section: Allow users to discuss polls in a moderated comment section.
+4. Poll Categories: Organize polls into different categories (e.g., academic, extracurricular, campus services).
+5. Data Export: Allow administrators to export poll data in various formats (CSV, PDF).
+6. Multi-language Support: Implement support for multiple languages, starting with Thai and English.
 
 ## Features Not To Be Implemented
-To be added.
+1. Integration with Social Media: To maintain privacy and focus on internal university matters.
+2. Monetary Transactions: This platform will not handle any financial operations.
+3. External User Registration: Only KU students and staff will be allowed to participate.
+4. Real-time Chat: The focus is on polling, not real-time communication.
 
 ## References
-To be added.
+1. [Django Documentation](https://docs.djangoproject.com/)
+2. [Python Official Documentation](https://docs.python.org/)
