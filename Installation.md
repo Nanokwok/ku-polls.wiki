@@ -39,6 +39,14 @@
   copy sample.env .env
   ```
 7. Run migrations  
-```python manage.py migrate```
+```
+python manage.py migrate
+```
+8. Load initial data
+```
+python manage.py loaddata data/polls-2.json
+```
 8. run server
-```python manage.py runserver```
+```
+python manage.py runserver
+```
