@@ -1,5 +1,3 @@
-# Iteration 2 Plan
-
 ## Goal
 Enhance the Django polls application with improved functionality, user experience, and code quality within a 7-day timeframe.
 
