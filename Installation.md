@@ -7,11 +7,17 @@
 ### Steps
 
 1. clone or download the code from Github  
-```git clone https://github.com/nanokwok/ku-polls.git```  
+```
+git clone https://github.com/nanokwok/ku-polls.git
+```  
 2. change directory to the project root  
-```cd ku-polls```
+```
+cd ku-polls
+```
 3. Create virtual environment
-```python -m venv venv```
+```
+python -m venv venv
+```
 4. Activate virtual environment
 - On MacOS or Linux:
   ```
@@ -22,7 +28,9 @@
   .venv\Scripts\activate.bat
   ```
 5. install dependencies  
-```pip install -r requirements.txt```
+```
+pip install -r requirements.txt
+```
 6. Set Up the Secret Key (For Development)
 - Create a file named `.env` in the same directory as `manage.py`:
 - If you don't have a SECRET_KEY, you can set one up temporarily using:
