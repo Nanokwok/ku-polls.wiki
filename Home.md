@@ -5,4 +5,4 @@ Project documents and software design documents.
 * [Iteration1 Plan](https://github.com/Nanokwok/ku-polls/wiki/Iteration-1-Plan) with features ,goals ,milestones, and acceptance criteria for Iteration 1
 * [Iteration2 Plan](https://github.com/Nanokwok/ku-polls/wiki/Iteration-2-Plan) with features ,goals ,milestones, and acceptance criteria for Iteration 2
 * [Iteration3 Plan](https://github.com/Nanokwok/ku-polls/wiki/Iteration-3-Plan) with features ,goals ,milestones, and acceptance criteria for Iteration 3
-* [Iteration1 Domain model](https://github.com/Nanokwok/ku-polls/wiki/Domain-model-%E2%80%90-Iteration-1) for Iteration1 Domain model
+* [Domain model](https://github.com/Nanokwok/ku-polls/wiki/Domain-model) for Domain model
