@@ -3,25 +3,18 @@
 
 ## Class Diagram Description for Iteration 3
 
-![image](https://github.com/user-attachments/assets/fd6717f9-7688-4cce-a1b0-204c89570ab6)
+![image](https://github.com/user-attachments/assets/a80cabfa-3cce-4f47-9281-27ab0da06c28)
 
-### Classes
+# Domain Model: Question, Choice, and Vote
 
-- **Question**
-  - **Attributes:**
-    - `question_text: str` - A string representing the text of the question.
+## Reason for the New Model
 
-- **Choice**
-  - **Attributes:**
-    - `choice_text: str` - A string representing the text of the choice.
+Added the `Vote` model to make the voting system more flexible and allow us to:
+- **Track who voted** Now we know which user voted for which choice.
+- **Dynamic vote counting** Instead of keeping a static vote count, we can calculate how many votes a choice has by counting `Vote` records.
+- **Prevent multiple votes** We can easily prevent users from voting more than once on the same question.
 
-- **Votes**
-  - **Attributes:**
-    - `amount: int` - An integer representing the number of votes.
-    - `choice: choice` - The specific `Choice` that the votes are for.
+By creating a separate `Vote` model, we make it easier to manage votes and handle complex situations in the future.
 
-- **User**
-  - **Attributes:**
-    - `name: str` - 
-    - `password: str` - 
+
 
