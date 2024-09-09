@@ -52,7 +52,7 @@ python manage.py migrate
 ```
 8. Load initial data
 ```
-python manage.py loaddata data/polls-2.json
+python manage.py loaddata data/polls-v3.json
 ```
 8. run server
 ```
