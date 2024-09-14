@@ -58,3 +58,7 @@ python manage.py loaddata data/polls-v3.json
 ```
 python manage.py runserver
 ```
+if css seem not correct
+```
+python manage.py runserver --insecure
+```
