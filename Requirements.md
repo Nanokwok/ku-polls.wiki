@@ -11,4 +11,9 @@
 
 ## Nonfunctional Requirements
 
-To be added.
+1. **Performance**: The system should handle at least 50 concurrent users with minimal delays.
+2. **Security**: 
+   - Poll responses should be stored securely.
+   - User identity must be protected for anonymous responses.
+3. **Scalability**: The system should support an increasing number of polls and users without performance issues.
+4. **Usability**: The interface should be simple and easy to use, requiring no training for organizers or respondents.
