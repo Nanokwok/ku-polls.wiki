@@ -17,7 +17,13 @@ Other common formats are ratings such as 1 to 5, and short answer items.
 
 ### Stakeholders and Their Interests
 
-To be added.
+| **Stakeholder**      | **Goal or Needs**                                                                           |
+|----------------------|---------------------------------------------------------------------------------------------|
+| Event Organizer      | Easy way to get custom user feedback on an event.                                            |
+| Student Groups       | Query members' preferences or opinions, see ongoing results.                                 |
+| Poll Respondent      | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Event Participant    | See how everyone responds to a poll about the event.                                         |
+
 
 ## Vision
 
